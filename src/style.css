@@ -1,0 +1,37 @@
+/* --- CSS GLOBAL --- */
+:root {
+  /* Variables para el "Cristal Maestro" */
+  --glass-bg: rgba(255, 255, 255, 0.12); /* Fondo base muy transparente */
+  --glass-border: 1px solid rgba(255, 255, 255, 0.3); /* Borde sutil */
+  /* El truco del brillo: una sombra interna blanca arriba y una sombra suave oscura abajo */
+  --glass-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.15), /* Sombra de flotación */
+    inset 0 1px 2px rgba(255, 255, 255, 0.7); /* Brillo en el borde superior */
+  --glass-blur: blur(25px) saturate(120%); /* Mucho blur y saturación para colores vivos */
+  --glass-radius: 30px; /* Bordes súper redondeados como en la foto */
+  
+  /* Color de texto principal */
+  --text-primary: #FFFFFF;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #1a1a1a; /* Color de fondo por si falla la imagen */
+}
+
+/* El fondo de la aplicación. NECESITAS UNA IMAGEN REAL AQUÍ. */
+/* He puesto una de ejemplo de Unsplash con tonos cálidos como la de tu referencia */
+.app-background {
+  background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px; /* Espacio alrededor del panel flotante */
+  box-sizing: border-box;
+}
